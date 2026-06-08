@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My First Form</title>
+        <style> 
+            body {
+                font-family: Arial;
+                background-color:#f0f0f0;
+                display: flex;
+                justify-content: center;
+                padding: 50px;
+            }
+
+            form {
+                background-color: white;
+                padding: 30px;
+                border-radius:10px;
+                width: 400px;
+            }
+
+            h2 {
+                color:darkblue;
+                text-align: center;
+            }
+
+            input {
+                width: 100%;
+                padding: 10px;
+                margin: 10px 0;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+            }
+
+            button {
+                width: 100%;
+                padding: 10px;
+                background-color: darkblue;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+         </style>
+    </head>
+    <body>
+        <form onsubmit="return validateForm()">
+            <h2> Register Here</h2>
+            <input type="text" id="name" placeholder="Enter your name">
+            <input type="email" id="email" placeholder="Enter your email">
+            <input type="password" id="password" placeholder="Enter your password">
+            <input type="password" id="confirm" placeholder="Confirm your password">
+            <Button type="submit">Register</Button>
+        </form>
+        <script>
+                function validateForm(){
+                    let name= document.getElementById("name").value;
+                    let email= document.getElementById("email").value;
+                    let password= document.getElementById("password").value;
+
+                    if (name === "") {
+                        alert("Please enter your name!");
+                        return false;
+                    }
+
+                    if (email === "") {
+                        alert("Please enter your email!");
+                        return false;
+                    }
+
+                    if (password.length < 6) {
+                        alert("Password must be at least 6 characters!");
+                        return false;
+                    }
+
+                    let confirm = document.getElementById("confirm").value;
+
+                    if (password !== confirm) {
+                        alert("Passwords do not match!");
+                        return false;
+                    }
+
+                    alert("Registration successful! Welcome " + name + "!");
+                    return true;
+                }
+        </script>
+    </body>
+</html>

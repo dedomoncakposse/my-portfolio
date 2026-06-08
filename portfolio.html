@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> My protfolio</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                font-family: Arial;
+                color: #333;
+            }
+
+            /* Navigation */
+            nav {
+                position: fixed;
+                top: 0;
+                width: 100%;
+                background-color: darkblue;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 15px 40px;
+                z-index: 1000;
+            }
+
+            * logo {
+                color: white;
+                font-size: 24px;
+                font-weight: bold;
+            }
+
+            .nav-links a {
+                color: white;
+                text-decoration: none;
+                margin-left: 20px;
+                font-size: 16px;
+                transition: color 0.3s;
+            }
+
+            .nav-links a:hover {
+                color: #4a90e2;
+            }
+
+            /* Hero Section */
+            .hero {
+                background: linear-gradient(to right, darkblue, #4a90e2);
+                color: white;
+                height: 100vh;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                padding: 20px;
+            }
+
+            .hero h1 {
+                font-size: 48px;
+                margin-bottom: 20px;
+            }
+
+            .hero p {
+                font-size: 24px;
+                margin-bottom: 30px;
+            }
+
+            .btn { 
+                background-color: WHite;
+                color: darkblue;
+                padding: 15px 30px;
+                border-radius: 30px;
+                text-decoration: none;
+                font-weight: bold;
+                transition: transform 0.3s;
+            }
+
+            .btn:hover {
+                transform: scale(1.1);
+            }
+        </style>
+    </head>
+    <body>
+        
+        <nav>
+            <div class="logo">Dedomon CAKPOSSE</div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#project">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+
+        
+        <section class="hero">
+            <h1>Hi, This is Dedomon CAKPOSSE</h1>
+            <p>Full Satck Developer in Training</p>
+            <a href="#about" class="btn">Learn More About Me</a>
+        </section>
+
+        <section id="about" style="padding: 80px 40px; background-color: #f0f0f0;">
+            <h2 style="text-align: center; color: darkblue; margin-bottom: 40px;">About Me</h2>
+            <div style="display: flex; gap: 40px; align-items: center; max-width: 900px; margin: 0 auto;">
+                <div style="flex: 1;">
+                    <h3>Who Am I</h3>
+                    <p style="margin-top: 15px; line-height: 1.8;">
+                        Hi! My name is Dèdomon CAKPOSSE. I am a passionate Full Stack Developer currently learning modern web Development technologies including 
+                        HTML, CSS, JavaScript, Node.js and MySQL.
+                    </p>
+                    <p style="margin-top: 15px; line-height: 1.8;">
+                        I am committed to bulding beautiful and functional web applications
+                        that solve real world problems.
+                    </p>
+                </div>
+                <div style="flex: 1; background-color: darkblue; color: white;
+                            padding: 30px; border-radius: 10px; text-align: center;">
+                        <h3>Quick Facts</h3>
+                        <p style="margin-top: 15px;">Location: Benin</p>
+                        <p style="margin-top: 15px;">Role: Full Stack Developer</p>
+                        <p style="margin-top: 15px;">Goal: Building Amazing Apps</p>
+                        <p style="margin-top: 15px;">Passion: Coding & Problem Solving</p>
+                        </div>
+            </div>
+        </section>
+
+        <section id="skills" style="padding: 80px 40px; background-color: white;">
+            <h2 style="text-align: center; color: darkblue; margin-bottom: 40px;"> My Skills</h2>
+            <div style="display: flex; flex-wrap: wrap; gap: 20px;
+                        justify-content: center; max-width: 900px; margin: 0 auto;">
+            
+                <div style="background-color: darkblue; color: white;
+                            padding: 20px 30px; border-radius: 10px; text-align: center;
+                            transition: transform 0.3s; width: 150px;">
+                     <p> HTML</p>       
+                </div>
+
+                <div style="background-color: darkblue; color: white;
+                            padding: 20px 30px; border-radius: 10px; text-align: center;
+                            transition: transform 0.3s; width: 150px;">
+                    <p>CSS</p>        
+                </div>
+
+                <div style="background-color: darkblue; color: white;
+                            padding: 20px 30px; border-radius: 10px; text-align: center;
+                            transition: transform 0.3s; width: 150px;">
+                    <p>JavaScript</p>        
+                </div> 
+
+                <div style="background-color: darkblue; color: white;
+                            padding: 20px 30px; border-radius: 10px; text-align: center;
+                            transition: transform 0.3s; width: 150px;">
+                    <p>Node.js</p>        
+                </div>
+
+                <div style="background-color: darkblue; color: white;
+                            padding: 20px 30px; border-radius: 10px; text-align: center;
+                            transition: transform 0.3s; width: 150px;">
+                    <p>MySQL</p>        
+                </div>
+
+                <div style="background-color: darkblue; color: white;
+                            padding: 20px 30px; border-radius: 10px; text-align: center;
+                            transition: transform 0.3s; width: 150px;">
+                    <p>React</p>        
+                </div>
+                
+            </div>
+        </section>
+        
+
+        <section id="projects" style="padding: 80px 40px; background-color: #f0f0f0;">
+            <h2 style="text-align: center; color: darkblue; margin-bottom: 40px;"> My Projects</h2>
+            <div style="display: flex; gap: 20px; justify-content: center;
+                        flex-wrap: wrap; max-width: 900px; margin: 0 auto;">
+                        
+                <div style="background-color: white; padding: 30px; border-radius: 10px;
+                            width: 250px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+                            transition: transform 0.3s;">
+                    <h3 style="color: darkblue;">Protfolio Website</h3>    
+                    <p style="margin-top: 10px; color: #666;">A personal portfolio Website
+                    built with HTML, CSS, and JavaScript</p>
+                    <p style="margin-top: 15px; color: #4a90e2;">HTML &#124 CSS &#124 JavaScript</p>
+            </div>
+            
+            <div style="background-color: white; padding: 30px; border-radius: 10px;
+                        width: 250px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+                        transition: transform0.3s;">
+                <h3 style="color: darkblue;">Coming soon</h3>
+                <p style="margin-top: 10px; color: #666;">More exciting projects
+                currently in development</p>
+                <p style="margin-top: 15px; color: #4a90e2;">Stay Tuned!</p>            
+            </div>
+            </div>
+        </section>
+
+        <section id="contact" style="padding: 80px 40px; background-color: white;">
+            <h2 style="text-align: center; color: darkblue; margin-bottom: 40px;">Contact Me</h2>
+            <div style="max-width: 600px; margin: 0 auto;">
+                <form onsubmit="return sendMassage()">
+                    <input type="text" id="contactName" placeholder="Your name"
+                    style="width: 100%; padding: 15px; margin-bottom: 15px;
+                    border: 2px solid #ccc; border-radius: 10px; font-size: 16px;">
+
+                    <input type="email" id="contactEmail" placeholder="Your Email"
+                    style="width: 100%; padding: 15px; margin-bottom: 15px;
+                    border: 2px solid #ccc; border-radius: 10px; font-size: 16px;">
+
+                    <textarea id="contactMessage" placeholder="Your Message" rows="6"
+                    style="width: 100%; padding: 15px; margin-bottom: 15px;
+                    border: 2px solid #ccc; border-radius: 10px; font-size: 16px;
+                    resize: none;"></textarea>
+
+                    <button type="submit"
+                        style="width: 100%; padding: 15px; background-color: darkblue;
+                        color: white; border: none; border-radius: 10px; font-size: 18px;
+                        cursor: pointer;">
+                        Send Message    
+                    </button>
+                </form>
+                <p id="contactResult" style="text-align: center; margin-top: 20px;
+                    color: darkblue; font-size: 18px;"></p>
+            </div>
+        </section>
+
+        <script>
+            function sendMassage() {
+                let name = document.getElementById("contactName").value;
+                let email = document.getElementById("contactEmail").value;
+                let message = document.getElementById("contactMessage").value;
+
+                if (name === "") {
+                    alert("Please enter your name!");
+                    return false;
+                }
+                if (email === "") {
+                    alert("Please enter your email!");
+                    return false;
+                }
+                if (message === "") {
+                    alert("Please enter your message!");
+                    return false;
+                }
+
+                document.getElementById("contactResult").innerHTML = 
+                "Thank you " + name + "! Your Message has been received!";
+                 
+                document.getElementById("contactName").value = "";
+                document.getElementById("contactEmail").value = "";
+                document.getElementById("contactMessage").value = "";
+                
+                return false;
+            }
+        </script>
+    </body>
+</html>

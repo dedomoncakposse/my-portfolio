@@ -1,0 +1,33 @@
+import { useState, useEffect } from 'react';
+
+function App() {
+  const [users, setUsers] = useState([]);
+
+  useEffect(function() {
+    fetch('http://localhost:3000/api/users')
+      .then(function(response) {
+        return response.json();
+      })
+      .then(function(data) {
+        setUsers(data);
+      });
+  }, []);
+
+  return (
+    <div style={{ fontFamily: 'Arial', maxWidth: '800px', margin: '50px auto', padding: '20px' }}>
+      <h1 style={{ color: 'darkblue', textAlign: 'center' }}>Users from Database</h1>
+      
+      {users.map(function(user) {
+        return (
+          <div key={user.id} style={{ background: '#f0f0f0', padding: '20px', 
+                                      borderRadius: '10px', marginBottom: '15px' }}>
+            <h3 style={{ color: 'darkblue' }}>{user.name}</h3>
+            <p>Email: {user.email}</p>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+export default App;
